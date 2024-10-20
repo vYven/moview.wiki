@@ -1,4 +1,4 @@
-## Propósito:
+## Propósito
 ### Breve descripción del proyecto y su objetivo principal
 ### ¿Qué problema o necesidad resuelve?
 
